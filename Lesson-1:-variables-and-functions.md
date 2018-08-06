@@ -48,9 +48,9 @@ void MyDay()
 }
 Lastly, functions can be called only from other functions. There is a root function in every program (sometimes it is hidden under an engine or framework). In C#, it is int Main().
 return statement is important also, because it stops execution of a function at that line of code. For example
-`void Test()
-{
-  Console.WriteLine("I will be printed");
-  return;
-  Console.WriteLine("I will not be printed");
-}`
+`void Test()`
+`{`
+  `Console.WriteLine("I will be printed");`
+  `return;`
+  `Console.WriteLine("I will not be printed");`
+`}`
