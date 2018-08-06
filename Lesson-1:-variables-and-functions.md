@@ -15,13 +15,14 @@ So let's go back to our example and write a function in C#! :)
 
 ## Functions
 Just like a variable a function needs to have a type and a name. Plus, it also needs to have 0 to n parameters.
-
 float Test(float x)
 {
   float ourRes = x * x + 1;
   return ourRes;
 }
-A parameter inside a function is a variable, so it has a type and a name (float x). We store result to another variable (ourRes). In the end we want a number to be returned from a function, so we return it with the return statement (return ourRes)
+A parameter inside a function is a variable, so it has a type and a name (float x). We store result to another variable (ourRes). 
+In the end we want a number to be returned from a function, so we return it with the return statement-
+return ourRes
 We call our function like this: 
 Test(1);
 Or 
@@ -46,3 +47,10 @@ void MyDay()
   Sleep() ;
 }
 Lastly, functions can be called only from other functions. There is a root function in every program (sometimes it is hidden under an engine or framework). In C#, it is int Main().
+return statement is important also, because it stops execution of a function at that line of code. For example
+`void Test()
+{
+  Console.WriteLine("I will be printed");
+  return;
+  Console.WriteLine("I will not be printed");
+}`
