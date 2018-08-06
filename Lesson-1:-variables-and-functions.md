@@ -1,8 +1,5 @@
-### Lesson 1: variables and functions
-
-The building blocks of any program are variables and functions. Functions are instructions that tells a computer (CPU) to do something. 
-
-The definition should be familiar if you remember maths. F(x) = x * x + 1 is an example of a simple maths function. Note x here. We can put any number instead of x and we will get the result back. F(1) = 2, F(10)= 101 and so on.
+## Intro
+The building blocks of any program are variables and functions. Functions are instructions that tells a computer (CPU) to do something. The definition should be familiar if you remember maths. F(x) = x * x + 1 is an example of a simple maths function. Note x here. We can put any number instead of x and we will get the result back. F(1) = 2, F(10)= 101 and so on.
 A parameter for function is called a variable. A variable needs to be defined and always has a type. Some languages have no type definitions ,  it guessses the type. Languages like that are weakly typed. But we will be learning C# and it has types for every variable, that's why the language is strongly typed.
 
 ## Variables
