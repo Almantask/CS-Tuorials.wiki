@@ -3,13 +3,13 @@ The building blocks of any program are variables and functions. Functions are in
 A parameter for function is called a variable. A variable needs to be defined and always has a type. Some languages have no type definitions ,  it guessses the type. Languages like that are weakly typed. But we will be learning C# and it has types for every variable, that's why the language is strongly typed.
 
 ## Variables
-There are different types for variables: into is short for integer, float is short for floating point number, string- used for text. In C# you declare a variable by first saying it's type and then a name. You define the value by writing '=' sign. For example:
-int someWholeNumber
-string someText
-float someNumberWithComma
-float c = 1.005
-string SomeText = "abc"
-int SomeWholeNumber = 123
+There are different types for variables: int is short for integer, float is short for floating point number, string- used for text. In C# you declare a variable by first saying it's type and then a name. You define the value by writing '=' sign. For example:
+int someWholeNumber;
+string someText;
+float someNumberWithComma;
+float c = 1.005;
+string SomeText = "abc";
+int SomeWholeNumber = 123;
 Note here, that SomeWholeNumber and someWholeNumber are 2 different variables. Capitalisation in C# matters!
 So let's go back to our example and write a function in C#! :)
 
@@ -21,16 +21,18 @@ float Test(float x)
   return ourRes;
 }
 A parameter inside a function is a variable, so it has a type and a name (float x). We store result to another variable (ourRes). In the end we want a number to be returned from a function, so we return it with the return statement (return ourRes)
-We call our function like this: Test(1);
-Or Test(10.1)
+We call our function like this: 
+Test(1);
+Or 
+Test(10.1);
 Every line of code (more precisely every instruction of code) has to be separated with ';' in C#.
 A function doesn't need to have any parameters to be passed. It doesn't even need to return anything. But when a function has nothing to return its type is void. Imagine if just wanted to program your routine (let's say it doesn't change). 
 void MyDay()
 {
   WakeUp() ;
   Shower() ;
-   Breakfast();
-   BrushTeeth() ;
+  Breakfast();
+  BrushTeeth() ;
   Travel() ;
   Work() ;
   Lunch() ;
