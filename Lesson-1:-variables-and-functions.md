@@ -1,6 +1,11 @@
 ### Lesson 1: variables and functions
-The building blocks of any program are variables and functions. Functions are instructions that tells a computer (CPU) to do something. The definition should be familiar if you remember maths. F(x) = x * x + 1 is an example of a simple maths function. Note x here. We can put any number instead of x and we will get the result back. F(1) = 2, F(10)= 101 and so on.
+
+The building blocks of any program are variables and functions. Functions are instructions that tells a computer (CPU) to do something. 
+
+The definition should be familiar if you remember maths. F(x) = x * x + 1 is an example of a simple maths function. Note x here. We can put any number instead of x and we will get the result back. F(1) = 2, F(10)= 101 and so on.
 A parameter for function is called a variable. A variable needs to be defined and always has a type. Some languages have no type definitions ,  it guessses the type. Languages like that are weakly typed. But we will be learning C# and it has types for every variable, that's why the language is strongly typed.
+
+## Variables
 There are different types for variables: into is short for integer, float is short for floating point number, string- used for text. In C# you declare a variable by first saying it's type and then a name. You define the value by writing '=' sign. For example:
 int someWholeNumber
 string someText
@@ -10,6 +15,8 @@ string SomeText = "abc"
 int SomeWholeNumber = 123
 Note here, that SomeWholeNumber and someWholeNumber are 2 different variables. Capitalisation in C# matters!
 So let's go back to our example and write a function in C#! :)
+
+## Functions
 Just like a variable a function needs to have a type and a name. Plus, it also needs to have 0 to n parameters.
 float Test(float x)
 {
