@@ -15,6 +15,7 @@ So let's go back to our example and write a function in C#! :)
 
 ## Functions
 Just like a variable a function needs to have a type and a name. Plus, it also needs to have 0 to n parameters.
+
 float Test(float x)
 {
   float ourRes = x * x + 1;
