@@ -17,20 +17,23 @@ So let's go back to our example and write a function in C#! :)
 
 ## Functions
 Just like a variable a function needs to have a type and a name. Plus, it also needs to have 0 to n parameters.
+```cs
 float Test(float x)
 {
   float ourRes = x * x + 1;
   return ourRes;
 }
+```
 A parameter inside a function is a variable, so it has a type and a name (float x). We store result to another variable (ourRes). 
 In the end we want a number to be returned from a function, so we return it with the return statement-
 return ourRes
 We call our function like this: 
-Test(1);
+```csTest(1);```
 Or 
-Test(10.1);
+```csTest(10.1);```
 Every line of code (more precisely every instruction of code) has to be separated with ';' in C#.
 A function doesn't need to have any parameters to be passed. It doesn't even need to return anything. But when a function has nothing to return its type is void. Imagine if just wanted to program your routine (let's say it doesn't change). 
+```cs
 void MyDay()
 {
   WakeUp() ;
@@ -48,11 +51,18 @@ void MyDay()
   Shower() ;
   Sleep() ;
 }
-Lastly, functions can be called only from other functions. There is a root function in every program (sometimes it is hidden under an engine or framework). In C#, it is int Main().
+```
+Lastly, functions can be called only from other functions. There is a root function in every program (sometimes it is hidden under an engine or framework). In C#, it is 
+```cs 
+public static void Main(string[] args) 
+```
+or something along those lines (Main function is the most important thing to note here
 return statement is important also, because it stops execution of a function at that line of code. For example
-`void Test()`
-`{`
-  `Console.WriteLine("I will be printed");`
-  `return;`
-  `Console.WriteLine("I will not be printed");`
-`}`
+```cs
+void Test()
+{
+  Console.WriteLine("I will be printed");
+  return;
+  Console.WriteLine("I will not be printed");
+}
+```
