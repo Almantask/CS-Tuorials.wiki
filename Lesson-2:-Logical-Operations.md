@@ -1,4 +1,3 @@
-### Lesson 2: logical operations
 Sometimes, when we want a straight answer to a question, we ask the person to answer either yes or no. Voting for something is the same, either for or against. Is it hot today? Yes!
 
 Such questions have one thing in common- 2 possible answers. Something that can have only two possible answers is called a **bit** in programing and to make it more simple, it is either 0 or 1. 0 is false, 1 is true.
