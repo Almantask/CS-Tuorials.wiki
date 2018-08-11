@@ -4,12 +4,12 @@ A parameter for function is called a variable. A variable needs to be defined an
 
 ## Variables
 There are different types for variables: int is short for integer, float is short for floating point number, string- used for text. In C# you declare a variable by first saying it's type and then a name. You define the value by writing '=' sign. For example:
-int someWholeNumber;
+```int someWholeNumber;
 string someText;
 float someNumberWithComma;
 float c = 1.005;
 string SomeText = "abc";
-int SomeWholeNumber = 123;
+int SomeWholeNumber = 123;```
 Note here, that SomeWholeNumber and someWholeNumber are 2 different variables. Capitalisation in C# matters!
 So let's go back to our example and write a function in C#! :)
 
