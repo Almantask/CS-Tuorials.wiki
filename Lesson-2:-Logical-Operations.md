@@ -45,9 +45,9 @@ int a = 5;
 int b =1;
 bool isAMoreThanB = a  + b > 5;
 if(isAMoreThanB)
-  Console. Writeline("a + b is more than 5");
+  Console.Writeline("a + b is more than 5");
 else{
-  Console. WriteLine(" a + b is less than or equal to 5");
+  Console.WriteLine(" a + b is less than or equal to 5");
 } 
 ```
 Note that in this case we simply evaluate a condition (a > b) and store it to IsAMoreThanB. Then use that, to check if it is true or false. 
