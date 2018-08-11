@@ -24,8 +24,7 @@ else if(vote=="against")
 }
 else
 {
-  Console. WriteLine("invalid vote");
-  // return is not a must, just stops execution. 
+  Console.WriteLine("invalid vote"); // return is not a must, just stops execution. 
   return;
 }
 ```
@@ -35,9 +34,9 @@ Here are some more examples on logical expressions:
 int a = 5;
 int b =1;
 if(a + b > 5)
-  Console. Writeline("a + b is more than 5);
+  Console.Writeline("a + b is more than 5");
 else{
-  Console. WriteLine(" a + b is less than or equal to 5");
+  Console.WriteLine(" a + b is less than or equal to 5");
 }
 ```
 In this case first if will be executed. Note that one if has no "{}" and the other one does. Both mean the same thing. "{}" is scipable only when there is a single statement to be executed. For 2 or more "{}" is mandatory.
