@@ -55,6 +55,9 @@ void MyDay()
 Lastly, functions can be called only from other functions. There is a root function in every program (sometimes it is hidden under an engine or framework). In C#, it is 
 ```cs 
 public static void Main(string[] args) 
+{
+  // Your initial code goes there.
+}
 ```
 or something along those lines (Main function is the most important thing to note here
 return statement is important also, because it stops execution of a function at that line of code. For example
