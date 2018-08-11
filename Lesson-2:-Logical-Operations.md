@@ -45,7 +45,7 @@ int a = 5;
 int b =1;
 bool isAMoreThanB = a  + b > 5;
 if(isAMoreThanB)
-  Console. Writeline("a + b is more than 5);
+  Console. Writeline("a + b is more than 5");
 else{
   Console. WriteLine(" a + b is less than or equal to 5");
 } 
