@@ -12,7 +12,7 @@ bool isDone = true;
 Now that you know how to store the result, how do you check if something is true or false? Here comes the if statement! 
 Let's say a person voted and you want to check if it voted for or against. It would be done like this: 
 ```cs
-string vote = "for" ;
+string vote = "for";
 bool isFor;
 if(vote=="for") 
 {
@@ -24,7 +24,7 @@ else if(vote=="against")
 }
 else
 {
-  Console. WriteLine("invalid vote") ;
+  Console. WriteLine("invalid vote");
   // return is not a must, just stops execution. 
   return;
 }
