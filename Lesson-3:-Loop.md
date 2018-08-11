@@ -63,4 +63,3 @@ boxesLeft--;
 
 Imagine you had many boxes of candies and you wanted to share every candy inside of those boxes with other people.  One loop is for every box then another one for every candy in the box.
 This concludes lesson 3
---------------
