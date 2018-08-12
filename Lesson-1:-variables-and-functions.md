@@ -60,7 +60,7 @@ public static void Main(string[] args)
 }
 ```
 or something along those lines (Main function is the most important thing to note here
-return statement is important also, because it stops execution of a function at that line of code. For example
+return statement is, because it stops execution of a function at that line of code. For example
 ```cs
 void Test()
 {
