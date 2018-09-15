@@ -1,1 +1,2 @@
 ## Intermediate C#
+Knowing the basics is good and all, but preferably, you should go through shortcuts and make your life easier. If you can, use what is done for you. Don't reinvent a wheel. In this chapter we will try to grasp some nice features that C# has to offer.
