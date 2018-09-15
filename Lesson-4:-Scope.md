@@ -1,3 +1,4 @@
+## Scope
 How far can you see? It all depends where and who you are. The same goes for elements in code.
 A function and a variable and a class (more about it later) all have a scope. Scope is a range which says from where to where a variable function or class is visible. We want our programs to know and store just enough to work, that's why seeing everything and storing everything is simply inefficient. Scope essentially is {}. Outside the scope stuff does not exist.
 A few things to note about arrays: index will never be less than 0 and trying to get an element of bigger index than elements count - 1 will result in out of range exception (exception is an error). Also, you cannot change size of an array without creating a new one and you cannot copy arrays with '=', because it will link them, but not make a copy. The magic behind this will be explained in future lessons.
