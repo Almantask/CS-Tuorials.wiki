@@ -17,7 +17,7 @@ List stores elements giving them an integer as an indexer. Sometimes we would li
 Literally a dictionary comes to help. Dictionary is a generic collection with two types in itself, storing key-value pairs. Key needs to be unique, value can be whatever.
 ```cs
 Dictionary<string, string> enToLt = new Dictionary<string, string>() ;
-enToLt. Add("Hi", "Labas);
+enToLt. Add("Hi", "Labas");
 // assigns Labas to translation. 
 var translation = enToLt[" Hi"] ;
 ```
