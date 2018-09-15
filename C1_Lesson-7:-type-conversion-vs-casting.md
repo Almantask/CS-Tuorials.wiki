@@ -1,3 +1,4 @@
+Type conversion vs casting
 In so many cases we convert one unit to another. Euros to dollars, meters to centimeters and so on. But that is not a type, since all of them are essentially floats. An example for type conversion is a boy turning into a man, or a man turning to a woman. Rounding up float to a whole number can turn it into int. Enforcing an int to act like float is also a type conversion. Simply saying that an a float turns into an int is enough to convert it, but on this case, with a cost. So how is it all done?
 Most simple type conversion is Casting. It is done using brackets and a type in between. 
 ```cs
