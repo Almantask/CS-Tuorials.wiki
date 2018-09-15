@@ -27,3 +27,4 @@ By ref:
 Add2(referenceType) ;
 Add3(ref valueType) ;
 ```
+valueType remains 1 after Add1 is done, because it actually passed a copy of that value and there was no link between the copy and the original. referenceType will keep the change, so it will be 2 in the end. It will change, because it passes a copy of a reference instead, which points to the same value.
