@@ -1,3 +1,4 @@
+### Logical Operations
 Workout! 1 sittup, 2 sittups 3... Computer does it too and it's called a loop. Loop is something that repeats itself until a certain condition is reached. The most simple loop is for loop:
 ```cs
 void Workout() 
