@@ -1,1 +1,2 @@
 ## Final Word
+OOP is the giant lying behind every modern application these days. It's simply impossible to maintain large projects when you have no structure, when your code is tightly coupled between internal and external components. Reusing what you made and splitting everything into logical parts is what makes a program great.  Class is a logical holder of certain business interest. Interface is the abstraction through which communication between classes should happen. Don't be bound by details, use abstractions :)
