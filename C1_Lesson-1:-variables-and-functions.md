@@ -59,8 +59,8 @@ public static void Main(string[] args)
   // Your initial code goes there.
 }
 ```
-or something along those lines (Main function is the most important thing to note here
-return statement is, because it stops execution of a function at that line of code. For example
+or something along those lines.
+There is a special keyword in c#, called return. void returns at the end of function by default. But you can return earlier. Return keyword stops execution of a function and returns it to the place where it was called from. Return is also used to return a variable from a function. Example:
 ```cs
 void Test()
 {
