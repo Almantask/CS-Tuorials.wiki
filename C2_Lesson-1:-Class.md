@@ -20,7 +20,7 @@ public class Person
   Gender gender;
 }
 ```
-We just wrote some fields for a person class. Fields are variables of a function. 
+We just wrote some fields for a person class. Fields are variables of a class. 
 Note that I wrote Gender as a type. Should it be a class? If we care about a gender only at a level of knowing if it's a she or he, then we don't have to write a class. We can simply write some labels for category. And for that case, enum is perfect. It would be like this:
 enum Gender {male, female}. Enum starts from 0, but you can override it's index by assigning a value to it.
 Now what does a person do? Work(), Eat(); Sleep(float time), Talk(string message)
